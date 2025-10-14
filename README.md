@@ -47,5 +47,9 @@
 </p>
 <br>
 <br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antxnyiuuuu/antxnyiuuuu/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/antxnyiuuuu/antxnyiuuuu/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/antxnyiuuuu/antxnyiuuuu/output/pacman-contribution-graph.svg">
+</picture>
 
- ![snakkeee](https://github.com/user-attachments/assets/767354e9-fe1e-4009-b421-2f49388bfda5) 

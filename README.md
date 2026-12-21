@@ -18,6 +18,17 @@ Desarrollo y mantenimiento de soluciones para el sector financiero:
 - **Procesos automáticos** y generación de reportes.
 - **Despliegue de aplicaciones** con Docker y Kubernetes.
 
+## Proyectos recientes (código privado)
+
+**Plataforma de promociones con IoT** · Trabajo en equipo
+
+Portal para administrar campañas, premios, tiendas y dispositivos físicos conectados.
+
+- **Frontend:** Angular, con despliegue en AWS Amplify.
+- **Backend:** NestJS y TypeScript con arquitectura hexagonal, AWS Lambda, IoT Core y S3.
+- **Base de datos:** DynamoDB, con creación de tablas automatizada.
+- **CI/CD:** pipelines de GitHub Actions para frontend, backend y base de datos. El del backend se conecta a AWS sin claves guardadas (OIDC) y verifica el servicio después de cada despliegue.
+
 ## Proyectos destacados
 
 | Proyecto | Qué hace | Tecnologías |

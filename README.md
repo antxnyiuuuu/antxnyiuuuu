@@ -29,17 +29,6 @@ Portal para administrar campañas, premios, tiendas y dispositivos físicos cone
 - **Base de datos:** DynamoDB, con creación de tablas automatizada.
 - **CI/CD:** pipelines de GitHub Actions para frontend, backend y base de datos. El del backend se conecta a AWS sin claves guardadas (OIDC) y verifica el servicio después de cada despliegue.
 
-## Proyectos destacados
-
-| Proyecto | Qué hace | Tecnologías |
-| --- | --- | --- |
-| [Warmi Power Fest](https://github.com/antxnyiuuuu/wpowerfest) | Web oficial de un evento de unos 1.000 asistentes, con reserva de stands sobre un mapa. Trabajo en equipo. | React, TypeScript, Tailwind CSS |
-| [Hackathon KrakeDev](https://github.com/antxnyiuuuu/hackaton-krakedev) | Inscripción de equipos y panel de administración con exportación a Excel. | Next.js, Supabase, Tailwind CSS |
-| [Hospital App](https://github.com/antxnyiuuuu/hospital-app) | Gestión de doctores, pacientes, consultas y recetas. Trabajo en equipo. | Next.js, TypeScript, Spring Boot |
-| [Rescate en el Río Numérico](https://github.com/antxnyiuuuu/despliegue-michi-rio) | Juego educativo de 10 niveles sobre la recta numérica. | React, Vite, Framer Motion |
-| [Instituto MOVILIS](https://github.com/antxnyiuuuu/movilis-web) | Sitio institucional con oferta académica y admisiones. | Next.js, TypeScript, Tailwind CSS |
-| [Portafolio](https://github.com/antxnyiuuuu/portfolio) | Mi sitio personal, con experiencia, proyectos y formación. | Next.js, TypeScript |
-
 ## Tecnologías
 
 **Frontend y móvil**

@@ -1,51 +1,50 @@
-<h1 align="center"> Hola jdksa 👋, Soy Antony</h1>
+# Hola, soy Antony Chaguamate 👋
 
-<br>
-<p align="center">
-	<a href="https://github.com/anxnyiuuu">
-		<img src="https://readme-typing-svg.herokuapp.com/?lines=Frontend+Developer;React+%26+React+Native+Enthusiast;SQL+|+Python+|+Dart;Angular+|+HTML+|+CSS+|+JavaScript;Passionate+about+UI+Design+%26+Styling;Always+learning+new+technologies&center=true&width=500&height=45)](https://git.io/typing-svg)">
-	</a>
-</p>
+**Desarrollador Full-Stack** · Quito, Ecuador
 
-<h2>Sobre Mi <img src = "https://www.emojiall.com/images/240/telegram/1f44b.gif" width = 32px> </h2>
+Desarrollo software para el sector financiero y aplicaciones web completas con React, Next.js, Angular y Spring Boot.
 
-<pre>
-💻 Estoy desarrollando mis habilidades como Desarrollador Frontend | Apasionado por React y React Native
-📚 Actualmente estudio Sistemas de Información y fortalezco mi experiencia con proyectos académicos y personales
-📝 Me interesa especialmente el diseño y construcción de interfaces atractivas y fáciles de usar (UI/UX)
-🔭 Trabajo con React, React Native, Angular, SQL, Python, Dart, HTML, CSS y JavaScript
-🌱 Enfocado en mejorar mis habilidades en estilos, diseño de interfaces y experiencia de usuario
-🌟 Lenguajes principales: JavaScript, Python, SQL, CSS
-🚩 Interesado en el desarrollo de Aplicaciones Frontend y Móviles, explorando también nuevas tecnologías y tendencias
-</pre>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/antony-chaguamate-36ba00442)
+[![Correo](https://img.shields.io/badge/Correo-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:antonychaguamate@gmail.com)
 
+## Experiencia
 
+**Desarrollador Full-Stack Junior** · ClearMinds Consultores / Kotka Software Developments · Sept. 2025 – Actualidad
 
-<h2 >Tecnologías conocidas <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 32px> </h2>
-<!--tech stack icons-->
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=androidstudio,java,dart,flutter,py,css,html,js,angular,figma,nodejs,mysql,sqlite,git,github,docker,postman,eclipse,vscode,bash&perline=12" />
-  </a>
-</p>
-<br>
-<h2>Sigueme  <img src = "https://i.pinimg.com/originals/01/4d/cf/014dcf029666625b2bf98f890f9931a0.gif" width = 32px> </h2>
-<p align="center">
-<div style="display: flex; flex-direction: row; align-items: center; gap: 8px;">
-  <a href="https://open.spotify.com/user/31zenp2w2epgpjw5imrzcu75jowu?si=s5b1zYBHSbuejyiNAllyuw" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Spotify_icon.svg" alt="Spotify" width="64" height="64">
-  </a>
-  <a href="https://www.instagram.com/anto_.crxk?igsh=MWRjN3FjcmM4bmN6Yw==" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" width="64">
-  </a>
-  <a href="https://www.facebook.com/share/1FUp1RV2cp/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Facebook_icon.svg" alt="Facebook" width="64">
-  </a>
-  <a href="https://x.com/AntxnyzCC?t=BmBiRm2MRUjzX1Dmd0Hfsw&s=09" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Logo_of_Twitter.svg" alt="Twitter" width="64">
-  </a>
-</p>
-<br>
-<br>
+Desarrollo y mantenimiento de soluciones para el sector financiero:
 
-###
+- **Aplicaciones empresariales** con Spring Boot y Angular.
+- **Integración de servicios** REST y SOAP con bases de datos SQL Server.
+- **Procesos automáticos** y generación de reportes.
+- **Despliegue de aplicaciones** con Docker y Kubernetes.
+
+## Proyectos destacados
+
+| Proyecto | Qué hace | Tecnologías |
+| --- | --- | --- |
+| [Warmi Power Fest](https://github.com/antxnyiuuuu/wpowerfest) | Web oficial de un evento de unos 1.000 asistentes, con reserva de stands sobre un mapa. Trabajo en equipo. | React, TypeScript, Tailwind CSS |
+| [Hackathon KrakeDev](https://github.com/antxnyiuuuu/hackaton-krakedev) | Inscripción de equipos y panel de administración con exportación a Excel. | Next.js, Supabase, Tailwind CSS |
+| [Hospital App](https://github.com/antxnyiuuuu/hospital-app) | Gestión de doctores, pacientes, consultas y recetas. Trabajo en equipo. | Next.js, TypeScript, Spring Boot |
+| [Rescate en el Río Numérico](https://github.com/antxnyiuuuu/despliegue-michi-rio) | Juego educativo de 10 niveles sobre la recta numérica. | React, Vite, Framer Motion |
+| [Instituto MOVILIS](https://github.com/antxnyiuuuu/movilis-web) | Sitio institucional con oferta académica y admisiones. | Next.js, TypeScript, Tailwind CSS |
+| [Portafolio](https://github.com/antxnyiuuuu/portfolio) | Mi sitio personal, con experiencia, proyectos y formación. | Next.js, TypeScript |
+
+## Tecnologías
+
+**Frontend y móvil**
+
+![React, Next.js, Angular, TypeScript, JavaScript, Tailwind CSS y Flutter](https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,tailwind,flutter)
+
+**Backend y datos**
+
+![Java, Spring Boot, Node.js, Python, PostgreSQL, MySQL, Redis y Supabase](https://skillicons.dev/icons?i=java,spring,nodejs,py,postgres,mysql,redis,supabase)
+
+**Cloud y herramientas**
+
+![AWS, Docker, Kubernetes, Jenkins, Cloudflare, Git y Figma](https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,cloudflare,git,figma)
+
+## Formación
+
+- **Tecnólogo Superior en Desarrollo de Software**, Instituto Superior Tecnológico MOVILIS (2026)
+- **Programa Full-Stack**, KrakeDev (2024 – 2026)
+- En preparación: **AWS Certified AI Practitioner**
